@@ -1,0 +1,44 @@
+
+body {
+    background-color: #eaf3e6;
+    font-family: Arial, sans-serif;
+}
+
+.top {
+    text-align: center;
+    background-color: #477a50;
+    color: white;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.bird {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    margin: 20px auto;
+    padding: 15px;
+    width: 80%;
+    border-radius: 10px;
+    gap: 25px;
+}
+
+.image {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.left {
+    flex: 1;
+}
+
+.title {
+    color: #356b40;
+}
+
+.left p {
+    font-size: 18px;
+    line-height: 1.5;
+}
